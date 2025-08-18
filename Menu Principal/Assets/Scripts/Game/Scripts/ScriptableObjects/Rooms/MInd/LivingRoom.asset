@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: LivingRoom
+  m_EditorClassIdentifier: 
+  description: "Antes de voc\xEA se quer encostar na ma\xE7aneta, a porta abre. \n\nEla
+    range alto, quebrando o sil\xEAncio que se instaurava ali. \r\n\r\nVoc\xEA respira
+    fundo, e entra. \r\n\r\n\r\n\r\n\r\nAo atravess\xE1-la, o ar muda. \n\nUm sil\xEAncio
+    espesso toma conta, e a luz, avermelhada e opaca, parece brotar das frestas da
+    mem\xF3ria.\r\n\r\nVoc\xEA est\xE1 na sala de estar. Um lugar que reconhece,
+    e n\xE3o conhece ao mesmo tempo. \xC9 estranho.\r\n \r\n\r\nA arquitetura remete
+    a uma casa simples do interior \u2014 mas tudo est\xE1 coberto por uma tonalidade
+    vermelha. \n\nO ar \xE9 denso, como se a casa respirasse pesado, exalando mem\xF3rias.\n\n\r\nO
+    ch\xE3o range sob seus p\xE9s. \n\n\xC0 frente, uma TV antiga, com a tela desligada,
+    devolve o seu reflexo distorcido. \n\nEla repousa sobre um m\xF3vel de madeira
+    descascado, coberto por marcas de cinzas e riscos de faca. \n\nAo lado, um sof\xE1
+    afundado e um abajur tombado. \n\nAinda piscando, o que d\xE1 uma atmosfera ainda
+    mais sombria ao lugar. \n\nA minha esquerda tem um quadro. Ele parece limpo,
+    apesar do restante da casa.\n\r\nNa direita tem um corredor com v\xE1rias portas.
+    Est\xE1 dif\xEDcil de enxergar, mas parece que tem outra porta no fundo da sala.\n\nOlhar
+    o quadro?\n\nOu"
+  roomName: sala
+  exits:
+  - keyString: corredor
+    exitDescription: "Avan\xE7ar pelo corredor escuro?"
+    valueRoom: {fileID: 11400000, guid: c0a07173ad1782140966abcfa3fb7051, type: 2}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: Consultorio
+  m_EditorClassIdentifier: 
+  description: "Voc\xEA est\xE1 sentada em sua poltrona, no canto do consult\xF3rio.\r\n\r\nA
+    sala \xE9 banhada por uma luz dourada que escorre pelas janelas altas. O sol
+    atravessa as folhas das plantas no peitoril, projetando sombras dan\xE7antes
+    sobre o ch\xE3o de madeira clara.\r\n\r\n\xC0 esquerda, uma poltrona curva de
+    veludo verde-oliva parece ter sido desenhada para abra\xE7ar quem se deita. H\xE1
+    uma manta dobrada em seu encosto e um pequeno tapete circular de palha sob seus
+    p\xE9s.\r\n\r\n\xC0 direita, uma cadeira de balan\xE7o antiga repousa ao lado
+    de uma mesinha com livros de capas gastas. Ao fundo, a vista para a cidade pulsa
+    com pr\xE9dios e montanhas, emoldurada por cortinas leves que se movem com o
+    vento.\r\n\r\nOrqu\xEDdeas, samambaias e vasos de cer\xE2mica est\xE3o dispostos
+    com cuidado \u2013 como se cada planta tivesse um papel na cura.\r\n\r\nO ambiente
+    tem cheiro de ch\xE1 de ervas e madeira. E sil\xEAncio.  \r\nMas n\xE3o o sil\xEAncio
+    desconfort\xE1vel.  \r\n\xC9 um sil\xEAncio que escuta.\r\n\r\nVoc\xEA se sente
+    bem aqui. Voc\xEA se orgulha do espa\xE7o que lutou para construir.\r\n\r\nAlgu\xE9m
+    bate na porta. \xC9 ele.\r\n\r\nVoc\xEA esperava por ele.\r\n\r\nO rel\xF3gio
+    na parede marca 16:03. Um homem idoso entra, com passos arrastados e semblante
+    endurecido. Ele se senta lentamente \xE0 sua frente, sem dizer uma palavra.\r\n\r\nSeu
+    corpo est\xE1 ali, mas os olhos parecem presos no tempo. O ar carrega um leve
+    cheiro de caf\xE9 frio e papel velho.\r\n\r\nA filha dele ligou naquela manh\xE3,
+    aflita. \u201CEle surtou de novo\u2026 jogou uma panela contra a parede... por
+    favor, ajude meu pai.\u201D\r\n\r\nVoc\xEA inspira fundo. A presen\xE7a daquele
+    homem \xE9 densa. Como se algo estivesse sentado com ele. N\xE3o dita palavra
+    \u2014 mas ocupa espa\xE7o.\n\n\r\n[Comandos dispon\xEDveis:]  \r\nObservar-lo\r\nIniciar
+    conversa  \r\nAbrir Di\xE1rio\r\nPensar\r\nMergulhar\r\n"
+  roomName: consultorio
+  exits: []

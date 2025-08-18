@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: Entrace
+  m_EditorClassIdentifier: 
+  description: "Voc\xEA ainda sente o peso do corpo na poltrona\u2026 mas ele j\xE1
+    n\xE3o est\xE1 l\xE1.\n\r\nUma casa surge diante de voc\xEA, recortada em sombras
+    e vermelho.\r\nA estrutura parece normal \xE0 primeira vista \u2014 telhado inclinado,
+    porta de madeira, janelas fechadas. Mas h\xE1 algo\u2026 errado.\r\nPor tr\xE1s
+    das janelas, olhos. Olhos demais. Parados. Observando.\n\r\nUm frio cortante
+    percorre suas pernas.\n\r\nNo port\xE3o, a madeira range com o vento. H\xE1 um
+    nome riscado na placa: \u201CFam\xEDlia Alberto\u201D.\n\n\r\nVoc\xEA caminha
+    em dire\xE7\xE3o a porta. \n\nN\xE3o \xE9 a primeira vez que est\xE1 explorando
+    o inconsciente de algu\xE9m, mas voc\xEA sabe que nunca deixar\xE1 de ser menos
+    assustador.\r\n\n"
+  roomName: entrada
+  exits:
+  - keyString: sala
+    exitDescription: "Voc\xEA se v\xEA diante de uma porta entreaberta. A madeira
+      est\xE1 seca, lascada \u2014 como se ningu\xE9m a tocasse h\xE1 d\xE9cadas.
+      Voc\xEA hesita. Entrar?"
+    valueRoom: {fileID: 11400000, guid: c42471fe1ecee014f99b6facc6f317bd, type: 2}

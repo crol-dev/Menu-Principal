@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: Hallway
+  m_EditorClassIdentifier: 
+  description: "Voc\xEA segue por um corredor estreito, onde as paredes parecem apertar
+    seus ombros. \n\nExiste um porta, e\u2026 algo. Uma sombra. Voc\xEA tem certeza.
+    Deveria haver uma porta ali. \n\nVoc\xEA se sente estranha quanto ao sumi\xE7o
+    da porta. \n\nVoc\xEA sente que ela \xE9 importante, mas n\xE3o pode fazer nada\u2026
+    s\xF3 resta duas portas. \r\n\r\nUma est\xE1 \xE0 sua esquerda, uma porta. Est\xE1
+    trancada. Mas tem uma placa na porta:\r\n\u201CN\xE3o mexa com o que me resta\u201D.\r\n\r\nVoc\xEA
+    ainda n\xE3o consegue compreender o significado dela. Mas olhar para ela\u2026
+    adiciona um peso em seus ombros.\r\n\r\r"
+  roomName: corredor
+  exits:
+  - keyString: cozinha
+    exitDescription: "Na sua direita, voc\xEA consegue adivinhar o que tem l\xE1.
+      Uma cozinha. Adentrar o com\xF4do?  "
+    valueRoom: {fileID: 11400000, guid: fe7d13070206a4f4caec200087e2703a, type: 2}

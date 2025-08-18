@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: JoaoBedroom
+  m_EditorClassIdentifier: 
+  description: "Voc\xEA atravessa a porta rec\xE9m-destrancada. \n\nA madeira range
+    atr\xE1s de voc\xEA, como se resistisse \xE0 sua entrada at\xE9 o \xFAltimo segundo.\n\r\nAo
+    pisar no quarto, uma onda de frio corta sua pele. \n\nAqui n\xE3o h\xE1 luz vermelha
+    \u2014 apenas um azul profundo, como o fundo de um po\xE7o. \n\nAs paredes s\xE3o
+    \xFAmidas. O ar, denso e parado. N\xE3o h\xE1 janelas. N\xE3o h\xE1 sa\xEDda
+    vis\xEDvel.\n\r\nO espa\xE7o parece maior por dentro. Como se a mem\xF3ria distorcesse
+    tudo ao redor. Como se o quarto fosse infinito.\n\r\nH\xE1 uma cama no centro,
+    coberta por um len\xE7ol branco amarrotado. \n\nManchas escuras espalham-se como
+    sombras grudadas no tecido. \n\nUm espelho trincado reflete a figura de Jo\xE3o
+    \u2014 mas n\xE3o como ele \xE9 agora. Ele \xE9 jovem, talvez com seus 10 anos.\n\n
+    Ele est\xE1 em p\xE9, im\xF3vel. A cabe\xE7a baixa. O reflexo dele encara voc\xEA.
+    S\xF3 que... h\xE1 algo errado com aquele olhar.\n\r\nE ent\xE3o voc\xEA ouve.\n\r\nA
+    voz.\n\r\nEla n\xE3o vem de Jo\xE3o. N\xE3o vem de voc\xEA. Vem de todo o quarto.\n\r\n\u2014
+    In\xFAtil.\r\n \u2014 Fraco.\r\n \u2014 Voc\xEA \xE9 o problema.\r\n \u2014 Foi
+    por sua culpa.\n\r\nAs palavras escorrem pelas paredes como goteiras. Elas martelam,
+    repetem-se.\n\r\nS\xE3o as vozes que ele ouviu por anos. As vozes que ecoaram
+    at\xE9 se tornarem suas.\n\r\nA figura refletida no espelho come\xE7a a se mover.\n\r\nO
+    menino cresce. Estica. Transforma-se. Ganha bra\xE7os longos demais, dentes cerrados
+    e um rosto sem tra\xE7os \u2014 apenas um buraco, um grito congelado.\n\r\nA
+    sombra de Jo\xE3o. A raiva, o medo e a culpa. Tudo comprimido em uma criatura
+    deformada, moldada por d\xE9cadas de dor contida.\n\r\nEla se levanta da cama
+    como se escorresse da pr\xF3pria lembran\xE7a.\n\n\r\nEla quer te calar. Quer
+    te expulsar. Mas voc\xEA est\xE1 aqui por ele.\r\n"
+  roomName: quarto do joao
+  exits: []

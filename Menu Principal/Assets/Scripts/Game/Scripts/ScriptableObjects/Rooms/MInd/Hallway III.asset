@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3baf635140a6d041a3330fadc556f02, type: 3}
+  m_Name: Hallway III
+  m_EditorClassIdentifier: 
+  description: "Voc\xEA est\xE1 de volta ao corredor.\r\n\r\nMas\u2026 algo parece
+    errado aqui.\n\r\nVoc\xEA tinha certeza que havia apenas duas portas aqui.\r\nH\xE1
+    tr\xEAs.\n\r\nVoc\xEA nota que a nova porta est\xE1 come\xE7ando a pulsar uma
+    luz p\xE1lida. Ao se aproximar, ela revela um cadeado com tr\xEAs espa\xE7os
+    num\xE9ricos.\n\r\nVoc\xEA reconhece: um bloqueio mental. O subconsciente protege
+    algo aqui.\n\r\nVoc\xEA toca o cadeado com a ponta dos dedos. Ele est\xE1 frio.
+    Quase... ressentido.\r\n"
+  roomName: corredor3
+  exits:
+  - keyString: quarto do joao
+    exitDescription: "Voc\xEA entra no quarto\u2026 "
+    valueRoom: {fileID: 11400000, guid: 22a1bf0953d51d04b8e1bfe08e7d7381, type: 2}
